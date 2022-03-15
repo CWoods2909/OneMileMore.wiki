@@ -4,7 +4,7 @@
 
 **Home page/ all events
 
-![image](https://user-images.githubusercontent.com/83300311/158283260-a5718a6b-9825-447c-b2b1-0cbfd1c73a0a.png)
+![image](https://user-images.githubusercontent.com/83300311/158284610-d0977ae4-4e86-4f3e-821e-de82d6ac3380.png)
 
 
 **Users created events
