@@ -51,7 +51,7 @@ _**Destroy**_
   * So that it will no longer be listed as a viewable event
 
 ## COMMENTS
-### User reviews
+### User comments
 _**Create**_
 * As a logged in user I would like to be able to comment on an event
   * So that the comment is posted to the event page
