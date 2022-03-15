@@ -40,7 +40,7 @@ _**Create**_
 
 _**Read**_
 * As a logged in user I would like to be able to see all events
-  *So that I may view descriptions, comments and people attending
+ *So that I may view descriptions, comments and people attending
 
 _**Update**_
 * As a logged in user I would like to be able to update my event information by clicking on the edit button located on the event page
