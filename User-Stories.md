@@ -35,38 +35,38 @@
 ### Event Page
 _**Create**_
 * As a logged in user I want to be able to create an Event
- * So that I can host an event
-  * So that my event is viewable and can be commented on by any logged in user
+  * So that I can host an event
+    * So that my event is viewable and can be commented on by any logged in user
 
 _**Read**_
 * As a logged in user I would like to be able to see all events
- *So that I may view descriptions, comments and people attending
+  *So that I may view descriptions, comments and people attending
 
 _**Update**_
 * As a logged in user I would like to be able to update my event information by clicking on the edit button located on the event page
- * So that my updated event will be displayed for other users to see
+  * So that my updated event will be displayed for other users to see
 
 _**Destroy**_
 * As a logged in user I would like to be able to delete my event by clicking on the delete button located on the event page
- * So that it will no longer be listed as a viewable event
+  * So that it will no longer be listed as a viewable event
 
 ## COMMENTS
 ### User reviews
-_**Create**
+_**Create**_
 * As a logged in user I would like to be able to comment on an event
- * So that the comment is posted to the event page
+  * So that the comment is posted to the event page
 
 _**Read**_
 * As a logged in user I would like to be able to see all comments made on an event page
- * So that I may view individual comments made by other users
+  * So that I may view individual comments made by other users
 
 _**Update**_
 * As a logged in user I would like to be able to edit my comment by clicking the edit button on the corresponding event page
- * So that my updated review is displayed on the events page
+  * So that my updated review is displayed on the events page
 
 _**Destroy**_
 * As a logged in user I would like to be able to delete my comment by clicking on the delete button on the corresponding event page
- * So that my comment can no longer be viewed on the even page
+  * So that my comment can no longer be viewed on the even page
 
 
 
