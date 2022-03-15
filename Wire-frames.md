@@ -13,6 +13,9 @@
 
 **Individual events page
 
+![image](https://user-images.githubusercontent.com/83300311/158284049-ef735cfd-d55c-4e0b-99bb-366f1ffb34c1.png)
+
+
 
 
 
