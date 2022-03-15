@@ -1,4 +1,6 @@
 Welcome to the One Mile More wiki!
 
-![image](https://user-images.githubusercontent.com/83300311/158425998-ac8c8370-d12b-4854-b77a-560681826bc8.png)
+![image](https://user-images.githubusercontent.com/83300311/158429034-dbb73747-7d2a-4a74-89b4-d39109278e3f.png)
+
+
 
