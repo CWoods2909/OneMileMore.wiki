@@ -22,3 +22,9 @@
  * Logged in user can delete their comment
  * Any logged in user can view all comments on an event
 
+### 3 . Bonus Feature
+ ## User profile
+  * Logged in user can create a profile
+  * Logged in user can update/edit their profile
+  * Logged in user can delete their profile
+  * Logged in user can view all other user profiles
