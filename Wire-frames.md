@@ -15,6 +15,9 @@
 
 ![image](https://user-images.githubusercontent.com/83300311/158284049-ef735cfd-d55c-4e0b-99bb-366f1ffb34c1.png)
 
+** Create event form/modal 
+
+![image](https://user-images.githubusercontent.com/83300311/158284794-b0a0dae1-9c90-402f-a864-828061c27eeb.png)
 
 
 
