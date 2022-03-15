@@ -9,7 +9,7 @@
 
 **Users created events
 
-![image](https://user-images.githubusercontent.com/83300311/158283618-baf95436-459d-481c-bc50-020bf7a5eef3.png)
+![image](https://user-images.githubusercontent.com/83300311/158284428-9a7061c6-6d8a-41c3-b720-c24484f477ea.png)
 
 **Individual events page
 
