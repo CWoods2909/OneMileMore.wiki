@@ -17,6 +17,7 @@
 |column name| data type | details|
 |-----------|-----------|---------|
 |id |integer| not null, PK|
+| userId | integer | not null, FK |
 | eventName | string(100)| not null, unique|
 |location | string(100)| not null|
 |length | integer | not null|
