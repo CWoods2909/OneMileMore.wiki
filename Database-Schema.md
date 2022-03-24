@@ -21,9 +21,10 @@
 | eventName | string(100)| not null, unique|
 |location | string(100)| not null|
 |length | integer | not null|
-|startTime| dateTime | not null|
+|date| dateTime | not null|
+| time | string | not null |
 |description | text | not null|
-| createdAt | dateTime | not null |
+| createdAt | Date | not null |
 | updatedAt | dateTime | not null |  
 
 # Comments
