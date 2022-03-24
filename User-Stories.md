@@ -36,11 +36,11 @@
 _**Create**_
 * As a logged in user I want to be able to create an Event
   * So that I can host an event
-    * So that my event is viewable and can be commented on by any logged in user
+    * So that my event is viewable and can be commented on by any logged in user including myself.
 
 _**Read**_
 * As a logged in user I would like to be able to see all events
-  * So that I may view descriptions, comments and people attending
+  * So that I may view descriptions, and when clicked on, the rest of the information, including comments.
 
 _**Update**_
 * As a logged in user I would like to be able to update my event information by clicking on the edit button located on the event page
@@ -61,12 +61,12 @@ _**Read**_
   * So that I may view individual comments made by other users
 
 _**Update**_
-* As a logged in user I would like to be able to edit my comment by clicking the edit button on the corresponding event page
+* As a logged in user I would like to be able to edit my comment by clicking the edit button on the corresponding comment
   * So that my updated review is displayed on the events page
 
 _**Destroy**_
-* As a logged in user I would like to be able to delete my comment by clicking on the delete button on the corresponding event page
-  * So that my comment can no longer be viewed on the even page
+* As a logged in user I would like to be able to delete my comment by clicking the delete button on the corresponding comment
+  * So that my comment can no longer be viewed on the event page
 
 
 
